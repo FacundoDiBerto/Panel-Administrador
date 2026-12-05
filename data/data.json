@@ -1,0 +1,14 @@
+[
+  {
+    "id": 1,
+    "nombre": "Teclado",
+    "precio": 25000,
+    "categoria": "perifericos"
+  },
+  {
+    "id": 2,
+    "nombre": "Monitor",
+    "precio": 180000,
+    "categoria": "pantallas"
+  }
+]
